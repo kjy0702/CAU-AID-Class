@@ -52,8 +52,14 @@ Enter the sepal.length and petal.length for the iris in the format 'sepal_length
 Predicted Label: Virginica
 ```
 
+## Notes
+Ensure that the input for predictions is numeric and follows the correct format ('value1, value2').
+Modify the dataset loading path in the script if necessary.
+
 
 ## License
 This project is licensed under the [MIT License](LICENSE).
 
+## Author
+Developed by [kjy0702].
 ---
