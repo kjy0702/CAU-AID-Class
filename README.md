@@ -54,7 +54,7 @@ Predicted Label: Virginica
 
 ## Notes
 
-- Ensure that the input for predictions is numeric and follows the correct format (values separated by commas, e.g. `5.1,3.5,1.4,0.2`).
+- Ensure that the input for predictions is numeric and follows the correct format (`value1, value2').
 - Modify the dataset loading path in the script if necessary.
 
 
@@ -62,5 +62,5 @@ Predicted Label: Virginica
 This project is licensed under the [MIT License](LICENSE).
 
 ## Author
-Developed by [kjy0702]
+Developed by [kjy0702](https://github.com/kjy0702)
 ---
